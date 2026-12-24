@@ -83,9 +83,12 @@ def update(path, today, before=0, ahead=1):
         previous = archive.get(key, {})
         if "psalm" not in entry and all(entry.get(k) == previous.get(k) for k in ("first","second","gospel")) and previous.get("psalm"):
             entry["psalm"] = previous["psalm"]
+        entry["verified"] = today.isoformat()
         archive[key] = entry
         print(key, ", ".join(entry))
     path.write_text(json.dumps(archive, sort_keys=True, ensure_ascii=False, indent=2)+"\n")
+    if archive.get(today.isoformat(), {}).get("verified") != today.isoformat():
+        print("::warning::No hubo verificación de hoy. Solo se usarán citas ya verificadas para esta fecha.")
     if today.isoformat() not in archive:
         raise SystemExit("Sin citas verificadas para hoy. Se conserva el archivo anterior.")
 
