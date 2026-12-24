@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/lecturas.yml', 'lecturas.py']
+    paths: ['.github/workflows/lecturas.yml', 'lecturas.py', 'pasajes.py', 'biblia/**']
 permissions:
   contents: write
 concurrency: indice-lecturas
@@ -23,8 +23,9 @@ jobs:
           git fetch origin lecturas
           git worktree add --detach ../archivo FETCH_HEAD
           python3 lecturas.py ../archivo/lecturas.json
+          python3 pasajes.py ../archivo/lecturas.json ../archivo/pasajes
           cd ../archivo
-          git add lecturas.json
+          git add lecturas.json pasajes
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "Parroquia Siete Dolores"
           git config user.email "359571366+p-sietedolores@users.noreply.github.com"
