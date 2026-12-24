@@ -1,0 +1,32 @@
+name: Lecturas diarias
+on:
+  schedule:
+    - cron: '17 4,15 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/lecturas.yml', 'lecturas.py']
+permissions:
+  contents: write
+concurrency: indice-lecturas
+jobs:
+  actualizar:
+    if: github.repository == 'p-sietedolores/web-parroquial-demo'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Verificar las referencias de hoy y mañana en hora de Puerto Rico
+        run: |
+          git fetch origin lecturas
+          git worktree add --detach ../archivo FETCH_HEAD
+          python3 lecturas.py ../archivo/lecturas.json
+          cd ../archivo
+          git add lecturas.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "Parroquia Siete Dolores"
+          git config user.email "359571366+p-sietedolores@users.noreply.github.com"
+          git commit -m "Actualizar referencias litúrgicas"
+          git push origin HEAD:refs/heads/lecturas
