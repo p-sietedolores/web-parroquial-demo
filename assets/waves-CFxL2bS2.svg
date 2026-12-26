@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1060" preserveAspectRatio="none">
   <defs>
     <linearGradient id="lagoon" x1=".08" y1=".22" x2=".84" y2=".98">
-      <stop stop-color="#b3fbf0"/>
-      <stop offset=".36" stop-color="#5bd1dd" stop-opacity=".78"/>
-      <stop offset=".74" stop-color="#9fc8ff" stop-opacity=".36"/>
-      <stop offset="1" stop-color="#ccd7ff" stop-opacity=".05"/>
+      <stop stop-color="#fae1b8"/>
+      <stop offset=".36" stop-color="#e6bb84" stop-opacity=".78"/>
+      <stop offset=".74" stop-color="#d99d79" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#ffdbc4" stop-opacity=".05"/>
     </linearGradient>
     <linearGradient id="sky" x2=".12" y2="1">
-      <stop stop-color="#87caff" stop-opacity=".22"/>
-      <stop offset=".32" stop-color="#a3c3ff" stop-opacity=".72"/>
-      <stop offset=".68" stop-color="#d8ceff" stop-opacity=".54"/>
-      <stop offset="1" stop-color="#ffedfb" stop-opacity=".13"/>
+      <stop stop-color="#c9d7be" stop-opacity=".22"/>
+      <stop offset=".32" stop-color="#dcbda0" stop-opacity=".72"/>
+      <stop offset=".68" stop-color="#f3c398" stop-opacity=".54"/>
+      <stop offset="1" stop-color="#fff2d3" stop-opacity=".13"/>
     </linearGradient>
     <linearGradient id="light" x2=".9" y2=".6">
       <stop stop-color="white" stop-opacity=".88"/>
