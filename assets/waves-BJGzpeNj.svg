@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1060" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="lagoon" x1=".08" y1=".22" x2=".84" y2=".98">
+      <stop stop-color="#b3fbf0"/>
+      <stop offset=".36" stop-color="#5bd1dd" stop-opacity=".78"/>
+      <stop offset=".74" stop-color="#9fc8ff" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#ccd7ff" stop-opacity=".05"/>
+    </linearGradient>
+    <linearGradient id="sky" x2=".12" y2="1">
+      <stop stop-color="#87caff" stop-opacity=".22"/>
+      <stop offset=".32" stop-color="#a3c3ff" stop-opacity=".72"/>
+      <stop offset=".68" stop-color="#d8ceff" stop-opacity=".54"/>
+      <stop offset="1" stop-color="#ffedfb" stop-opacity=".13"/>
+    </linearGradient>
+    <linearGradient id="light" x2=".9" y2=".6">
+      <stop stop-color="white" stop-opacity=".88"/>
+      <stop offset=".44" stop-color="white" stop-opacity=".15"/>
+      <stop offset=".9" stop-color="white" stop-opacity=".65"/>
+    </linearGradient>
+  </defs>
+  <path d="M-5 255C249 277 270 707 780 604S1219 212 1450 185V1065H-5Z" fill="url(#lagoon)" stroke="url(#light)" stroke-width="2"/>
+  <path d="M-5 380C275 401 392 997 1048 540C1180 448 1340 341 1450 307V1065H-5Z" fill="url(#light)" opacity=".74"/>
+  <path d="M-5 950C469 880 871 136 1450 345V1065H-5Z" fill="url(#sky)" stroke="url(#light)" stroke-width="2"/>
+  <path d="M-5 861C552 1032 796 413 1450 675V1065H-5Z" fill="url(#light)" opacity=".83"/>
+</svg>
