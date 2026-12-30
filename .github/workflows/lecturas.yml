@@ -1,11 +1,6 @@
-name: Lecturas diarias
+name: Respaldo manual de lecturas
 on:
-  schedule:
-    - cron: '17 4,15 * * *'
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/lecturas.yml', 'lecturas.py', 'pasajes.py', 'biblia/**']
 permissions:
   contents: write
 concurrency: indice-lecturas

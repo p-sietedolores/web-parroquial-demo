@@ -5,16 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex, nofollow" />
     <meta name="referrer" content="no-referrer" />
-    <meta
-      http-equiv="refresh"
-      content="0;url=https://siete-dolores-testimonios-demo.netlify.app/admin/"
-    />
+    <script>
+      const demo = new URLSearchParams(location.search).get("demo") === "1";
+      location.replace("https://parroquia.p-sietedolores.workers.dev/admin/" + (demo ? "?demo=1" : ""));
+    </script>
+    <noscript><meta http-equiv="refresh" content="0;url=https://parroquia.p-sietedolores.workers.dev/admin/" /></noscript>
     <title>Acceso del equipo · Siete Dolores</title>
   </head>
   <body>
     <main>
       <h1>Parroquia Siete Dolores</h1>
-      <a href="https://siete-dolores-testimonios-demo.netlify.app/admin/"
+      <a href="https://parroquia.p-sietedolores.workers.dev/admin/"
         >Abrir el panel parroquial</a
       >
     </main>
